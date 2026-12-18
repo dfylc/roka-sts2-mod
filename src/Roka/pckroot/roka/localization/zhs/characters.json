@@ -1,0 +1,18 @@
+{
+  "AYATSUJI_ROKA.title": "绫紬芦花",
+  "AYATSUJI_ROKA.titleObject": "绫紬芦花",
+  "AYATSUJI_ROKA.shortTitle": "芦花",
+  "AYATSUJI_ROKA.description": "对自己的友人怀揣爱意的女孩，\n带着她留下的玩偶前往尖塔寻找她的踪迹。",
+  "AYATSUJI_ROKA.possessiveAdjective": "她的",
+  "AYATSUJI_ROKA.pronounObject": "她",
+  "AYATSUJI_ROKA.pronounPossessive": "她的",
+  "AYATSUJI_ROKA.pronounSubject": "她",
+  "AYATSUJI_ROKA.bestiaryQuote": "我还没杀过这个东西。",
+  "AYATSUJI_ROKA.cardsModifierTitle": "芦花卡牌",
+  "AYATSUJI_ROKA.cardsModifierDescription": "绫紬芦花的卡牌现在会出现在奖励和商店中。",
+  "AYATSUJI_ROKA.eventDeathPrevention": "我还有话没有说出口。",
+  "AYATSUJI_ROKA.goldMonologue": "[sine]这些……也许足够让我说出口了吧……[/sine]",
+  "AYATSUJI_ROKA.aromaPrinciple": "[sine][pink]我从来没有说出口。[/pink][/sine]",
+  "AYATSUJI_ROKA.banter.alive.endTurnPing": "慢慢来。",
+  "AYATSUJI_ROKA.banter.dead.endTurnPing": "……"
+}

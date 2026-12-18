@@ -1,0 +1,18 @@
+{
+  "AYATSUJI_ROKA.title": "Ayatsuji Roka",
+  "AYATSUJI_ROKA.titleObject": "Ayatsuji Roka",
+  "AYATSUJI_ROKA.shortTitle": "Roka",
+  "AYATSUJI_ROKA.description": "A girl carrying love for her dearest friend,\nclimbing the Spire with the doll she left behind to find her again.",
+  "AYATSUJI_ROKA.possessiveAdjective": "her",
+  "AYATSUJI_ROKA.pronounObject": "her",
+  "AYATSUJI_ROKA.pronounPossessive": "hers",
+  "AYATSUJI_ROKA.pronounSubject": "she",
+  "AYATSUJI_ROKA.bestiaryQuote": "I have not killed this thing yet.",
+  "AYATSUJI_ROKA.cardsModifierTitle": "Roka Cards",
+  "AYATSUJI_ROKA.cardsModifierDescription": "Roka cards will now appear in rewards and shops.",
+  "AYATSUJI_ROKA.eventDeathPrevention": "There are still things I have to say.",
+  "AYATSUJI_ROKA.goldMonologue": "[sine]Maybe this is enough to finally say it...[/sine]",
+  "AYATSUJI_ROKA.aromaPrinciple": "[sine][pink]I never said it out loud.[/pink][/sine]",
+  "AYATSUJI_ROKA.banter.alive.endTurnPing": "Take your time.",
+  "AYATSUJI_ROKA.banter.dead.endTurnPing": "..."
+}

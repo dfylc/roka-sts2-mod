@@ -1,0 +1,8 @@
+{
+	"UNSENT_LETTER.title": "Unsent Letter",
+	"NO_LONGER_MAILED_LETTER.title": "The Letter That Will Never Be Sent",
+	"UNSENT_LETTER.description": "At the start of combat, gain 2 [gold]Secret Crush[/gold] and cash in your [gold]Makeup[/gold].\nAt the start of combat, summon 1; at the start of each enemy turn, summon 1.\nWhen the enemy turn ends, if the [gold]Fox Doll[/gold] lives, purify one random debuff from you.\nWhenever you [gold]Exhaust[/gold] a card, summon 1.\nCombat card rewards always include one extra [gold]Outfit[/gold] card.",
+	"NO_LONGER_MAILED_LETTER.description": "At the start of combat, gain 3 [gold]Secret Crush[/gold], give 1 [gold]Relief[/gold] to all enemies and cash in your [gold]Makeup[/gold].\nAt the start of combat, summon 5; at the start of each enemy turn, summon 2.\nWhen the enemy turn ends, if the [gold]Fox Doll[/gold] lives, purify one random debuff from you.\nWhenever you [gold]Exhaust[/gold] a card, summon 1.\nCombat reward cards always include one extra [gold]Outfit[/gold] card.",
+	"UNSENT_LETTER.flavor": "Written many times over, never sent.",
+	"NO_LONGER_MAILED_LETTER.flavor": "The one it was meant for is gone, so it never has to be sent."
+}

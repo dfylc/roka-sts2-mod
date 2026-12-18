@@ -1,0 +1,8 @@
+{
+	"UNSENT_LETTER.title": "未寄出的信",
+	"NO_LONGER_MAILED_LETTER.title": "不再会被寄出的信",
+	"UNSENT_LETTER.description": "战斗开始时，获得2层[gold]暗恋[/gold]，并结算[gold]美妆[/gold]的层数加成。\n战斗开始时，召唤1；敌方回合开始时，召唤1。\n敌方回合结束时，若[gold]小狐狸玩偶[/gold]存活，随机为你净化一项减益。\n每当你[gold]消耗[/gold]一张牌时，召唤1。\n战斗胜利的卡牌奖励中，额外包含一张[gold]打扮[/gold]卡。",
+	"NO_LONGER_MAILED_LETTER.description": "战斗开始时，获得3层[gold]暗恋[/gold]，给予所有敌人1层[gold]释然[/gold]，并结算[gold]美妆[/gold]的层数加成。\n战斗开始时，召唤5；敌方回合开始时，召唤2。\n敌方回合结束时，若[gold]小狐狸玩偶[/gold]存活，随机为你净化一项减益。\n每当你[gold]消耗[/gold]一张牌时，召唤1。\n战斗胜利的卡牌奖励中，额外包含一张[gold]打扮[/gold]卡。",
+	"UNSENT_LETTER.flavor": "写了很多遍，最后还是没有寄出去。",
+	"NO_LONGER_MAILED_LETTER.flavor": "收信的人已经不在了，所以它不必再被寄出。"
+}

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>roka</AssemblyName>
+    <RootNamespace>Roka</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <DebugType>none</DebugType>
+    <NoWarn>CS8618;CS0169;CS0649;CS0067;CS0162</NoWarn>
+    <GameDir>D:\Steam\steamapps\common\Slay the Spire 2</GameDir>
+    <!-- The screenshot autopilot is a development tool. It is compiled out unless
+         -p:DevDrive=true is passed, so released builds cannot drive the game at all. -->
+    <DefineConstants Condition="'$(DevDrive)' == 'true'">$(DefineConstants);ROKA_DEV_DRIVE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="sts2"><HintPath>$(GameDir)\data_sts2_windows_x86_64\sts2.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="GodotSharp"><HintPath>$(GameDir)\data_sts2_windows_x86_64\GodotSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(GameDir)\data_sts2_windows_x86_64\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BaseLib"><HintPath>D:\Steam\steamapps\workshop\content\2868840\3737335127\BaseLib\BaseLib.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
